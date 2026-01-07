@@ -1,0 +1,37 @@
+{
+  "name": "evosecurity",
+  "version": "1.0.0",
+  "description": "A production-grade, privacy-safe Node.js security SDK.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "example": "ts-node examples/express-demo.ts"
+  },
+  "keywords": [
+    "security",
+    "sdk",
+    "typescript",
+    "nodejs",
+    "protection",
+    "firewall"
+  ],
+  "author": "EvoSecurity Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.27",
+    "express": "^4.22.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "directories": {
+    "example": "examples"
+  }
+}
